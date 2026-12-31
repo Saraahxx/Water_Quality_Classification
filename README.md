@@ -11,7 +11,7 @@ The workflow includes data exploration, checking missing values and duplicates, 
 ## Files
 
 - `notebooks/water_quality_classification.ipynb` — documented Python notebook, including code and step-by-step explanations.
-- `presentation/Water_Quality_Presentation.pptx` — original presentation slides.
+- [`presentation/Water_Quality_Presentation.pdf`](presentation/Water_Quality_Presentation.pdf) — original 13-slide presentation, available to preview directly on GitHub.
 - `requirements.txt` — Python dependencies.
 - `.gitignore` — excludes temporary and generated files.
 
