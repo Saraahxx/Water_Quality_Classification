@@ -1,5 +1,9 @@
-## Original project presentation
+## Project presentation
 
-The project includes an original 13-slide PowerPoint presentation (`Water_Quality_Presentation.pptx`) covering the problem, Kaggle dataset, exploration, preprocessing, three models, results and conclusions. The PowerPoint file cannot be transmitted through the current text-only GitHub connector. Upload it to this folder using GitHub's **Add file → Upload files** interface. Until then, this directory contains the presentation overview only.
+[View the 13-slide PDF presentation](Water_Quality_Presentation.pdf).
 
-Original presentation: **Water Quality Classification — Predicting Water Potability Using Machine Learning**.
+**Water Quality Classification — Predicting Water Potability Using Machine Learning**
+
+The slides cover the water-potability problem, Kaggle dataset, data exploration and preparation, Decision Tree, KNN and Neural Network models, reported results, and conclusion.
+
+The PDF is a presentation of the original project. The updated notebook uses leakage-safe preprocessing and its results may differ from the figures shown in the slides.
